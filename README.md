@@ -1,5 +1,9 @@
 # mail
 
+> 2026-11-19: ara.ax 메일 서버는 github.com/ara-ax/maild 로 역사째 떼어 갔다. 이 저장소는 마로 개인
+> krisam.in 용이다. /internal/v1 과 사건 웹훅 코드는 남아 있지만 운영(ns mail)에서는 env 를 비워 꺼 두었고,
+> MAIL_FORWARD_DOMAIN(ara.ax 를 ara1 maild 로 넘김)만 공인 IP 하나 때문에 쓴다.
+
 A self-hosted, multi-tenant mail server built around OAuth — from scratch, in Go.
 
 Think mailcow, but OIDC-first: humans sign in with your identity provider
